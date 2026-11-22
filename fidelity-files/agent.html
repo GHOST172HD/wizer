@@ -14,25 +14,24 @@
 </head>
 <body class="fid-body fid-agent agent-body">
   <header class="fid-header agent-header">
+    <a class="fid-back-icon" href="../index.html" aria-label="Retour au site"><img src="../assets/icons/back_red_button_icon_227868.png" alt="" width="44" height="44"></a>
     <a href="../index.html" aria-label="Retour à Wizer Institut"><img class="fid-logo" src="../assets/logo/wizer.webp" alt="Wizer Institut"></a>
-    <a href="../index.html" class="fid-outline">← Retour au site</a>
   </header>
   <main class="fid-wrap agent-wrap">
     <div class="fid-intro">
-      <p class="eyebrow">WIZER INSTITUT · ESPACE RÉSERVÉ</p>
+      <p class="eyebrow">WIZER INSTITUT</p>
       <h1>ACCÈS <span>AGENT.</span></h1>
-      <p>Un seul accès pour gérer les cartes fidélité et les communications du salon.</p>
     </div>
 
     <div id="agent-loading" class="fid-loading" aria-live="polite">
       <img src="../assets/logo/wizer.webp" alt="Vérification de la session">
-      <p>Vérification de l’accès…</p>
+      <p>Vérification…</p>
     </div>
     <div id="agent-message" class="fid-msg" role="status" aria-live="polite" hidden></div>
 
     <section id="agent-auth" class="fid-card agent-auth" hidden aria-labelledby="agent-auth-title">
       <h2 id="agent-auth-title">Connexion du personnel</h2>
-      <p class="fid-help">Entrez le mot de passe habituel des agents pour ouvrir les deux espaces.</p>
+      <p class="fid-help">Entrez la clé d’accès du salon</p>
       <form id="agent-form" class="fid-form">
         <label>Mot de passe du salon
           <input name="password" type="password" minlength="16" autocomplete="current-password" required>
@@ -42,27 +41,23 @@
     </section>
 
     <section id="agent-dashboard" class="agent-dashboard" hidden aria-labelledby="agent-dashboard-title">
-      <div class="agent-dashboard-top">
-        <div><p class="eyebrow">SESSION AGENT ACTIVE</p><h2 id="agent-dashboard-title">Que souhaitez-vous faire ?</h2></div>
-        <button id="agent-logout" class="fid-outline" type="button">Déconnexion</button>
-      </div>
       <div class="agent-choices">
         <a class="agent-choice" href="scan-fidelity.html">
-          <span class="agent-choice-icon" aria-hidden="true">▦</span>
+          <img class="agent-choice-icon agent-choice-icon--img" src="../assets/icons/qr-code.png" alt="" aria-hidden="true" width="57" height="57">
           <span class="agent-choice-caption">GESTION DES POINTS</span>
           <strong>Fidelity</strong>
-          <span class="agent-choice-detail">Scanner les QR codes, retrouver les clientes et valider une prestation.</span>
-          <span class="agent-choice-link">Ouvrir le scanner <span aria-hidden="true">↗</span></span>
+          <span class="agent-choice-detail">Scanner les QR codes et valider une prestation.</span>
         </a>
         <a class="agent-choice" href="marketing-fidelity.html">
           <span class="agent-choice-icon" aria-hidden="true">✉</span>
           <span class="agent-choice-caption">COMMUNICATION CLIENT</span>
           <strong>Marketing</strong>
-          <span class="agent-choice-detail">Rédiger des messages, personnaliser les emails et suivre les campagnes.</span>
-          <span class="agent-choice-link">Ouvrir le marketing <span aria-hidden="true">↗</span></span>
+          <span class="agent-choice-detail">Rédiger des messages et personnaliser les emails.</span>
         </a>
       </div>
-      <p class="agent-session-help">Le mot de passe est demandé une seule fois durant la session agent. Pensez à vous déconnecter sur un appareil partagé.</p>
+      <div class="agent-dashboard-top">
+        <button id="agent-logout" class="fid-outline" type="button">Déconnexion</button>
+      </div>
     </section>
   </main>
   <footer class="fid-footer"><a href="../confidentialite.html">Confidentialité</a><span>© Wizer Institut</span></footer>

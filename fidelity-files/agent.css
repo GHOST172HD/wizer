@@ -57,6 +57,16 @@
     background:#411820;
     color:#ffbfc4; }
 
+/* Icône image (QR code) : même taille que les autres icônes (57×57), sans cadre doublé */
+.agent-choice-icon--img { display:block;
+    width:57px;
+    height:57px;
+    object-fit:contain;
+    border:0;
+    border-radius:0;
+    background:none;
+    padding:0; }
+
 .agent-choice-caption { margin-top:6px;
     font-size:.7rem;
     letter-spacing:.12em;

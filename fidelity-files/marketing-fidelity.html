@@ -12,11 +12,11 @@
 </head>
 <body class="fid-body fid-agent marketing-body">
  <header class="fid-header marketing-header">
+  <a class="fid-back-icon" href="agent.html" aria-label="Retour à l'espace agent"><img src="../assets/icons/back_red_button_icon_227868.png" alt="" width="44" height="44"></a>
   <a href="../index.html" aria-label="Accueil Wizer"><img class="fid-logo" src="../assets/logo/wizer.webp" alt="Wizer Institut"></a>
-  <a class="fid-outline" href="agent.html">← Espace agent</a>
  </header>
  <main class="fid-wrap marketing-wrap">
-  <div class="fid-intro"><p class="eyebrow">ESPACE RÉSERVÉ AUX AGENTS</p><h1>WIZER <span>MARKETING.</span></h1><p>Écrivez une fois, personnalisez pour chaque cliente abonnée.</p></div>
+  <div class="fid-intro"><h1>WIZER <span>MARKETING.</span></h1></div>
   <div id="market-message" class="fid-msg" role="status" aria-live="polite" hidden></div>
   <div id="market-app" hidden>
    <div class="market-toolbar"><div><span class="eyebrow">ENVOIS PROMOTIONNELS</span><h2>Nouvelle campagne</h2></div></div>
@@ -31,7 +31,6 @@
      <form id="campaign-form" class="fid-form market-form">
       <label>Objet de l'email<input id="campaign-subject" type="text" maxlength="140" required value="Une surprise vous attend chez Wizer ❤️" placeholder="Ex. Une offre spéciale pour {{prenom}}"></label>
       <label>Message pour les clientes
-       <span class="fid-help">Écrivez simplement votre texte. Les liens HTTPS deviennent cliquables. Les prénoms et points sont ajoutés automatiquement avec les variables ci-dessous.</span>
        <textarea id="campaign-message" minlength="8" maxlength="3500" rows="9" required>Bonjour {{prenom}},
 
 Nous avons une nouveauté à vous présenter chez Wizer Institut !
@@ -53,13 +52,12 @@ Découvrez nos services : https://wizer-kin.com/services.html
        <label>Texte sur le bouton<input id="campaign-button-label" type="text" maxlength="80" value="Découvrir Wizer" required></label>
        <label>Destination du bouton (HTTPS)<input id="campaign-button-url" type="url" maxlength="400" value="https://wizer-kin.com/" required></label>
       </div>
-      <p class="fid-help">Chaque cliente recevra son propre email avec son prénom, son nom et son nombre de points. Seules les personnes ayant accepté les promotions sont sélectionnées. Chaque email contient un lien de désabonnement.</p>
-      <button type="submit" class="fid-primary" id="campaign-send">Envoyer aux clientes abonnées</button>
+      <button type="submit" class="fid-primary" id="campaign-send">Envoyer</button>
      </form>
     </section>
     <section class="market-panel market-preview-panel">
      <div class="market-heading"><span class="market-number">02</span><h3>Aperçu du message</h3></div>
-     <div class="market-preview-caption">Exemple fictif : Marie Exemple, 6 points</div>
+     <div class="market-preview-caption">Exemple : Marie, 6 points</div>
      <div class="market-mail-preview">
       <div class="market-mail-brand">WIZER INSTITUT <span>· FIDELITY</span></div>
       <h3 id="preview-subject"></h3>

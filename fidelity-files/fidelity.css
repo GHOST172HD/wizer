@@ -60,3 +60,12 @@
 .fid-marketing-settings .fid-check{display:flex;align-items:flex-start;gap:12px;font-size:.9rem;line-height:1.5;}
 .fid-marketing-settings .fid-check input{margin-top:3px;}
 .fid-marketing-link{margin-bottom:14px;text-decoration:none;max-width:100%;}
+
+/* Bouton retour en icône (en-tête des pages scan et marketing) */
+.fid-back-icon{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;border-radius:50%;transition:transform .2s ease,filter .2s ease}
+.fid-header{--fid-icon:clamp(38px,6vw,48px)} /* taille de référence : la flèche et le logo en dépendent */
+.fid-back-icon img{display:block;width:var(--fid-icon);height:var(--fid-icon)}
+/* Logo proportionnel à la flèche (pages agent, scan et marketing) : même hauteur, largeur automatique */
+.fid-back-icon + a .fid-logo{height:var(--fid-icon);width:auto;max-width:none}
+.fid-back-icon:hover,.fid-back-icon:focus-visible{transform:scale(1.08);filter:drop-shadow(0 0 10px rgba(209,17,22,.55))}
+@media(prefers-reduced-motion:reduce){.fid-back-icon{transition:none}.fid-back-icon:hover,.fid-back-icon:focus-visible{transform:none}}
